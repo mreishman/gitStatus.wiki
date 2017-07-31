@@ -1,3 +1,27 @@
+### 1.4.1
+
+
+<ul>
+			<li>
+				Bug Fixes
+				<ul>
+					<li>
+						Fixes issues with cache saving
+					</li>
+					<li>
+						Fixed bug with errors on checking branch info from remove servers
+					</li>
+					<li>
+						Bug fixes for setup process
+					</li>
+					<li>
+						Bug fixes for update process
+					</li>
+				</ul>
+			</li>
+		</ul>
+
+
 ## 1.4
 
 <ul>
