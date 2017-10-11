@@ -1,3 +1,47 @@
+### 1.4.3
+
+<ul>
+			<li>
+				Features
+				<ul>
+					<li>
+						Updated updater
+					</li>
+					<li>
+						Option (default true) to only refresh visible tabs
+					</li>
+					<li>
+						Added custom options for post urls
+					</li>
+				</ul>
+			</li>
+			<li>
+				Bug Fixes
+				<ul>
+					<li>
+						Fixed issue with cache clear popup verify cleared
+					</li>
+					<li>
+						Fixed some bugs with displaying cache information
+					</li>
+				</ul>
+			</li>
+		</ul>
+
+### 1.4.2
+
+<ul>
+			<li>
+				Added button to reset cache (if needed, under advanced)
+			</li>
+			<li>
+				Added button to enable / disable cache
+			</li>
+			<li>
+				Fixed update bug with version numbers and changelog
+			</li>
+		</ul>
+
 ### 1.4.1
 
 
