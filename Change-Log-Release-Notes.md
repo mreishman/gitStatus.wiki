@@ -1,3 +1,333 @@
+### 3.2.2
+
+<ul>
+			<li>
+				Bug Fixes
+				<ul>
+					<li>
+						Fixed bug with git diff logic not loading for master branch
+					</li>
+					<li>
+						Fixed styling to make individual loading spinners uniform with other elements
+					</li>
+					<li>
+						Added refresh button to info page
+					</li>
+					<li>
+						Fixed bug with pause poll from initial load not working exactly as specified
+					</li>
+					<li>
+						Added poll check for version update / refresh if version changed.
+					</li>
+					<li>
+						Fixed bug with groups showing up if only one group present
+					</li>
+					<li>
+						Clicking on links open in new tab (for branch name / website url / issue link)
+					</li>
+				</ul>
+			</li>
+		</ul>
+
+
+### 3.2.1
+
+<ul>
+			<li>
+				Bug Fixes
+				<ul>
+					<li>
+						Fixed bug with new git branch logic 
+					</li>
+				</ul>
+			</li>
+		</ul>
+
+
+
+## 3.2
+
+<ul>
+			<li>
+				Features
+				<ul>
+					<li>
+						Added show more button on commit history
+					</li>
+					<li>
+						Added archive button to tmporarly disable watch list or server watch list entries
+					</li>
+					<li>
+						Added history feature (shows branch history in info panel)
+					</li>
+				</ul>
+			</li>
+			<li>
+				Bug Fixes
+				<ul>
+					<li>
+						Fixed bug with commit display with very long lines breaking styles
+					</li>
+					<li>
+						Fixed bug with git diff not working with branches that do not have links
+					</li>
+				</ul>
+			</li>
+		</ul>
+
+
+
+### 3.1.2
+
+<ul>
+			<li>
+				Bug Fixes
+				<ul>
+					<li>
+						Fixed bug with get branchname logic for branches not in cache
+					</li>
+				</ul>
+			</li>
+		</ul>
+
+
+
+
+### 3.1.1
+
+<ul>
+			<li>
+				Bug Fixes
+				<ul>
+					<li>
+						Added better error check for git diff ajax call
+					</li>
+					<li>
+						Added git fetch command before check for difference
+					</li>
+					<li>
+						Fixed bug with switching sites not correctly upading commit tab
+					</li>
+				</ul>
+			</li>
+		</ul>
+
+
+
+
+
+
+## 3.1
+
+
+<ul>
+			<li>
+				Features
+				<ul>
+					<li>
+						Added info page to sidebar
+					</li>
+					<li>
+						Added background refresh rate (polls less frequently if in background)
+					</li>
+					<li>
+						Added different cache options (only save or only read)
+					</li>
+				</ul>
+			</li>
+		</ul>
+
+
+
+
+
+# 3.0
+
+<ul>
+			<li>
+				Features
+				<ul>
+					<li>
+						Added expanded tab for commit history of current branch
+					</li>
+					<li>
+						Log-Hog and other apps installed on server will be displayed in an iframe on sidebar
+					</li>
+				</ul>
+			</li>
+		</ul>
+
+
+
+
+### 2.0.2
+
+<ul>
+			<li>
+				Bug Fixes
+				<ul>
+					<li>
+						Actually fixed issue with names not linking correctly when cached
+					</li>
+				</ul>
+			</li>
+		</ul>
+
+
+
+
+
+
+### 2.0.1
+
+<ul>
+			<li>
+				Bug Fixes
+				<ul>
+					<li>
+						Fixed issue with poll logic and external servers
+					</li>
+					<li>
+						Fixed issue with saving on watchlist / watchlist server (for dropdown menu values)
+					</li>
+					<li>
+						Fixed setup bug with welcome page not redirecting correctly
+					</li>
+					<li>
+						Fixed issue with Dev Box Color Settings display not showing up correctly sometimes
+					</li>
+					<li>
+						Fixed issue with title links not correclty showing up for poll type 2
+					</li>
+					<li>
+						Fixed issue with block setting and poll type 2 requests for external servers
+					</li>
+				</ul>
+			</li>
+		</ul>
+
+
+
+
+
+
+# 2.0
+
+<ul>
+			<li>
+				Features
+				<ul>
+					<li>
+						Changed poll method (for server / node setup)
+					</li>
+					<li>
+						Added second watchlist (first is a list of servers, second is a list of watch folders)
+					</li>
+					<li>
+						Option to change between github to gitlab
+					</li>
+				</ul>
+			</li>
+			<li>
+				Bug Fixes
+				<ul>
+					<li>
+						Changed pause to clear timer
+					</li>
+					<li>
+						New groups added on first load
+					</li>
+				</ul>
+			</li>
+		</ul>
+
+
+
+
+### 1.5.3
+
+
+<ul>
+			<li>
+				Bug Fixes
+				<ul>
+					<li>
+						Fix with error display from poll request
+					</li>
+				</ul>
+			</li>
+		</ul>
+
+
+
+
+
+
+### 1.5.1
+
+
+<ul>
+			<li>
+				Bug Fixes
+				<ul>
+					<li>
+						Changed cache storage method
+					</li>
+					<li>
+						More detailed error info
+					</li>
+					<li>
+						Fixed bugs with connect test dissapearing when adding / removing items from watch list
+					</li>
+				</ul>
+			</li>
+		</ul>
+
+
+
+
+
+
+## 1.5
+
+<ul>
+			<li>
+				Features
+				<ul>
+					<li>
+						Adds links to loghog / monitor in sidebar
+					</li>
+					<li>
+						Moved loghog check into the gitbranch logic
+					</li>
+					<li>
+						Added option to select default view group
+					</li>
+				</ul>
+			</li>
+			<li>
+				Bug Fixes
+				<ul>
+					<li>
+						Fixed issue with updating on home page (fixed refresh loop on some machines)
+					</li>
+					<li>
+						Fixed issue with updating on update page (same as above note)
+					</li>
+					<li>
+						Added delay check to saving the config file
+					</li>
+					<li>
+						Style changes to sidebar
+					</li>
+					<li>
+						Popup for duplicate names in watch list
+					</li>
+				</ul>
+			</li>
+		</ul>
+
+
 ### 1.4.3
 
 <ul>
