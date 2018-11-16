@@ -1,3 +1,134 @@
+
+
+### 3.3.3
+
+
+<ul>
+			<li>
+				Bug Fixes
+				<ul>
+					<li>
+						Fixed default group dropdown for pollt type 2 (worked for type 1)
+					</li>
+				</ul>
+			</li>
+		</ul>
+
+
+
+
+
+
+
+
+### 3.3.2
+
+<ul>
+			<li>
+				Bug Fixes
+				<ul>
+					<li>
+						Now clears cache on watchlist save / watchlist server save
+					</li>
+					<li>
+						Fixed display issue with loading spinner on commits after commits finished loading
+					</li>
+					<li>
+						New groups should be added on success of new poll requests if any groups are new
+					</li>
+					<li>
+						Groups now are removed on end of poll request if not needed anymore
+					</li>
+				</ul>
+			</li>
+		</ul>
+
+
+
+### 3.3.1.1
+
+
+<ul>
+			<li>
+				Bug Fixes
+				<ul>
+					<li>
+						Fixed bug with new poll logic (if less than one server is not marked as archive)
+					</li>
+				</ul>
+			</li>
+		</ul>
+
+
+
+
+### 3.3.1
+
+
+
+<ul>
+			<li>
+				Features
+				<ul>
+					<li>
+						Moved sidebar click to icon instead of just clicking on title bar (easier to click, less misclicks)
+					</li>
+				</ul>
+			</li>
+			<li>
+				Bug Fixes
+				<ul>
+					<li>
+						Poll logic now updates server watchlist before poll
+					</li>
+					<li>
+						Poll logic respects archvie if changed since initial load
+					</li>
+					<li>
+						Poll logic better manages changes in watchlist
+					</li>
+					<li>
+						Poll logic now gets version status each request
+					</li>
+				</ul>
+			</li>
+		</ul>
+
+
+
+## 3.3
+
+<ul>
+			<li>
+				Features
+				<ul>
+					<li>
+						Added back submenu (with links to external stuff)
+					</li>
+					<li>
+						Added pinned containers (when going between groups, keep some pinned containers view)
+					</li>
+					<li>
+						Highlights updated branches (fades after a few seconds)
+					</li>
+				</ul>
+			</li>
+			<li>
+				Bug Fixes
+				<ul>
+					<li>
+						Fixed bug with loading spinner not showing up correctly for viewing commits
+					</li>
+					<li>
+						Changed default poll type to 2
+					</li>
+				</ul>
+			</li>
+		</ul>
+
+
+
+
 ### 3.2.4
 
 <ul>
