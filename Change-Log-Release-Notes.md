@@ -1,3 +1,26 @@
+### 3.4.1.1
+
+<ul>
+			<li>
+				Bug Fixes
+				<ul>
+					<li>
+						Fixed setup bug
+					</li>
+					<li>
+						Fixed bug with cache status missing on initial load causing errors
+					</li>
+					<li>
+						Fixed bug with default values in config for archive
+					</li>
+					<li>
+						Fixed js bug on pages about href for windows
+					</li>
+				</ul>
+			</li>
+		</ul>
+
+
 ### 3.4.1
 
 <ul>
