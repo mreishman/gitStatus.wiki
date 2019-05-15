@@ -1,3 +1,122 @@
+## 4.1
+
+<ul>
+			<li>
+				Features
+				<ul>
+					<li>
+						Grouped Groups! (Ctrl / Command click to view more than one group)
+					</li>
+					<li>
+						Added a minimized display type (Same as standard prior to 4.1, Standard now shows last update info)
+					</li>
+				</ul>
+			</li>
+			<li>
+				Bug Fixes
+				<ul>
+					<li>
+						Expand menu dropdown near bottom of screen now changes directions on first click
+					</li>
+					<li>
+						Expand menu dropdown follows scroll of window
+					</li>
+				</ul>
+			</li>
+		</ul>
+
+
+
+
+
+# 4.0
+
+
+<ul>
+			<li>
+				Features
+				<ul>
+					<li>
+						New theme! (Lots of style changes)
+					</li>
+				</ul>
+			</li>
+			<li>
+				Bug Fixes
+				<ul>
+					<li>
+						Cleaned up look of settings pages making some settings easier to understand
+					</li>
+					<li>
+						Info panel in popup sidebar now easier to read at lower resolution
+					</li>
+					<li>
+						LED indicator switches to yellow when unsure of status
+					</li>
+				</ul>
+			</li>
+		</ul>
+
+
+
+### 3.4.3
+
+<ul>
+			<li>
+				Features
+				<ul>
+					<li>
+						Added option for custom git url
+					</li>
+					<li>
+						Buttons to move watchlist blocks up / down
+					</li>
+				</ul>
+			</li>
+			<li>
+				Bug Fixes
+				<ul>
+					<li>
+						Fixed issue with errors not displaying correctly when poll fails
+					</li>
+					<li>
+						Changed archive to dropdown from button
+					</li>
+					<li>
+						Fixed bug where adding a new server / removing a server would show dropdown inputs as text field inputs
+					</li>
+					<li>
+						Added consecutive save verify check on saves
+					</li>
+				</ul>
+			</li>
+		</ul>
+
+
+
+### 3.4.2
+
+<ul>
+			<li>
+				Features
+				<ul>
+					<li>
+						Added back individual refresh for poll type 2
+					</li>
+					<li>
+						Advanced
+						<ul>
+							<li>
+								Added option to block specific requests
+							</li>
+						</ul>
+					</li>
+				</ul>
+			</li>
+		</ul>
+
+
+
 ### 3.4.1.1
 
 <ul>
