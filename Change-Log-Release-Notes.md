@@ -1,3 +1,29 @@
+### 4.1.1
+
+<ul>
+			<li>
+				Features
+				<ul>
+					<li>
+						Added option to select default open tab in expanded info window
+					</li>
+				</ul>
+			</li>
+			<li>
+				Bug Fixes
+				<ul>
+					<li>
+						Font style change for updater
+					</li>
+					<li>
+						Created tabs for watchlist settings, more servers are now visible on one screen
+					</li>
+				</ul>
+			</li>
+		</ul>
+
+
+
 ## 4.1
 
 <ul>
